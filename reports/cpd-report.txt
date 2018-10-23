@@ -1,0 +1,890 @@
+Found a 101 line (228 tokens) duplication in the following files: 
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        ((AdministrationMemberPanel) this.parentView).updateView();
+    }
+    
+    @Override
+    protected void validateFields() {
+        super.validateFields();
+        this.validationSupport.registerValidator(this.role.getField(), Validator.createEmptyValidator("Seleziona ruolo"));
+    }
+    
+    /**
+     * Enum that represent form fields, with class field name, label name to show on form view,
+     * maxLength and a Predicate for validation test.
+     * @author nbrunetti
+     *
+     */
+    public enum Fields {
+        
+        /*
+         * This is a special case: the role has predefined values chosen by a combobox.
+         * Length and predicate should not be specified because they're not essential.
+         * They are however written to maintain consistency with codes written in other classes.
+         * The validity checks for role will be performed directly by Validator class.
+         */
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+        
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+            ROLE(20);
+            
+            private int length;
+            
+            private Length(final int length) {
+                this.length = length;
+            }
+            
+            /**
+             * Get length value
+             * @return length value
+             */
+            public int getLength() {
+                return this.length;
+            }
+        }
+    }
+}
+=====================================================================
+Found a 12 line (190 tokens) duplication in the following files: 
+Starting at line 85 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java
+Starting at line 85 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java
+Starting at line 88 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java
+Starting at line 82 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerPlayerFormPanelController.java
+
+        final AdministrationMember member = new AdministrationMember.Builder()
+                .name(data.get(APersonFormPanel.Fields.NAME.getClassFieldName()))
+                .surname(data.get(APersonFormPanel.Fields.SURNAME.getClassFieldName()))
+                .birthDate(LocalDate.parse(data.get(APersonFormPanel.Fields.BIRTHDATE.getClassFieldName())))
+                .birthPlace(data.get(APersonFormPanel.Fields.BIRTHPLACE.getClassFieldName()))
+                .nationality(data.get(APersonFormPanel.Fields.NATIONALITY.getClassFieldName()))
+                .residenceDistrict(data.get(APersonFormPanel.Fields.DISTRICT.getClassFieldName()))
+                .residenceAddress(data.get(APersonFormPanel.Fields.ADDRESS.getClassFieldName()))
+                .residenceCity(data.get(APersonFormPanel.Fields.CITY.getClassFieldName()))
+                .residenceNation(data.get(APersonFormPanel.Fields.NATION.getClassFieldName()))
+                .fiscalCode(data.get(APersonFormPanel.Fields.FISCALCODE.getClassFieldName()))
+                .administrationMemberRole(AdministrationMemberRole.of(
+=====================================================================
+Found a 78 line (176 tokens) duplication in the following files: 
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+        
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+            ROLE(20);
+            
+            private int length;
+            
+            private Length(final int length) {
+                this.length = length;
+            }
+            
+            /**
+             * Get length value
+             * @return length value
+             */
+            public int getLength() {
+                return this.length;
+            }
+        }
+    }
+}
+=====================================================================
+Found a 62 line (165 tokens) duplication in the following files: 
+Starting at line 93 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 88 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+
+        ADDRESS("address", "Indirizzo", Length.ADDRESS, BaseFormFieldsValidity.checkFieldLength(Length.ADDRESS.getLength())),
+        DESCRIPTION("description", "Descrizione", Length.DESCRIPTION, BaseFormFieldsValidity.checkFieldLength(Length.DESCRIPTION.getLength()));
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+        
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+            NAME(30),
+=====================================================================
+Found a 60 line (135 tokens) duplication in the following files: 
+Starting at line 163 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataFormPanel.java
+Starting at line 96 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerFormPanel.java
+
+        EXPULSION("expulsions", "Espulsioni", Length.EXPULSIONS, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLenght() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+=====================================================================
+Found a 60 line (131 tokens) duplication in the following files: 
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 94 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 89 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+        
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+=====================================================================
+Found a 60 line (131 tokens) duplication in the following files: 
+Starting at line 295 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/abstractviews/APersonFormPanel.java
+Starting at line 163 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataFormPanel.java
+Starting at line 96 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerFormPanel.java
+
+        FISCALCODE("fiscalCode", "Codice fiscale", Length.FISCALCODE, PersonFormFieldsValidity.checkFiscalCode());
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLenght() {
+            return this.length;
+        }
+        
+        /**
+         * Get int length
+         * @return int length
+         */
+        public final int getIntLength() {
+            return this.length.getLength();
+        }
+
+        /**
+         * Get Predicate to test validation
+         * @return {@link Predicate} to test validation
+         */
+        public final Predicate<String> getPredicate() {
+            return this.predicate;
+        }
+        
+        /**
+         * Length of fields
+         * @author nbrunetti
+         *
+         */
+        static enum Length {
+=====================================================================
+Found a 16 line (104 tokens) duplication in the following files: 
+Starting at line 145 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java
+Starting at line 146 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java
+Starting at line 145 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java
+
+        List<TableColumn<AdministrationMember, ?>> list = new ArrayList<>();
+       
+        list.add(getIdColumn());
+        list.add(getNameColumn());
+        list.add(getSurnameColumn());
+        list.add(getBirthdateColumn());
+        list.add(getBirtPlaceColumn());
+        list.add(getNationalityColumn());
+        list.add(getResidenceDistrictColumn());
+        list.add(getResidenceCityColumn());
+        list.add(getResidenceNationColumn());
+        list.add(getFiscalCodeColumn());
+        list.add(getRoleColumn());
+        return list;
+    }
+}
+=====================================================================
+Found a 13 line (96 tokens) duplication in the following files: 
+Starting at line 145 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java
+Starting at line 146 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java
+Starting at line 145 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java
+Starting at line 165 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java
+
+        List<TableColumn<AdministrationMember, ?>> list = new ArrayList<>();
+       
+        list.add(getIdColumn());
+        list.add(getNameColumn());
+        list.add(getSurnameColumn());
+        list.add(getBirthdateColumn());
+        list.add(getBirtPlaceColumn());
+        list.add(getNationalityColumn());
+        list.add(getResidenceDistrictColumn());
+        list.add(getResidenceCityColumn());
+        list.add(getResidenceNationColumn());
+        list.add(getFiscalCodeColumn());
+        list.add(getRoleColumn());
+=====================================================================
+Found a 35 line (91 tokens) duplication in the following files: 
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+Starting at line 163 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataFormPanel.java
+Starting at line 96 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerFormPanel.java
+
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+=====================================================================
+Found a 35 line (88 tokens) duplication in the following files: 
+Starting at line 94 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 89 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+Starting at line 295 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/abstractviews/APersonFormPanel.java
+
+        DESCRIPTION("description", "Descrizione", Length.DESCRIPTION, BaseFormFieldsValidity.checkFieldLength(Length.DESCRIPTION.getLength()));
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+=====================================================================
+Found a 35 line (87 tokens) duplication in the following files: 
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 83 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+Starting at line 295 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/abstractviews/APersonFormPanel.java
+
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+=====================================================================
+Found a 35 line (87 tokens) duplication in the following files: 
+Starting at line 94 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 89 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+Starting at line 163 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataFormPanel.java
+Starting at line 96 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerFormPanel.java
+
+        DESCRIPTION("description", "Descrizione", Length.DESCRIPTION, BaseFormFieldsValidity.checkFieldLength(Length.DESCRIPTION.getLength()));
+        
+        private String classFieldName;
+        private String label;
+        private Length length;
+        private Predicate<String> predicate;
+        
+        private Fields(final String classFieldName, final String label, final Length length, final Predicate<String> predicate) {
+            this.classFieldName = classFieldName;
+            this.label = label;
+            this.length = length;
+            this.predicate = predicate;
+        }
+        
+        /**
+         * Get class field name
+         * @return class field name
+         */
+        public final String getClassFieldName() {
+            return this.classFieldName;
+        }
+        
+        /**
+         * Get label string
+         * @return label string
+         */
+        public final String getLabel() {
+            return this.label;
+        }
+        
+        /**
+         * Get enum length
+         * @return enum length
+         */
+        public final Length getEnumLength() {
+=====================================================================
+Found a 10 line (75 tokens) duplication in the following files: 
+Starting at line 65 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 63 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+
+        ((FacilityPanel) this.parentView).updateView();
+    }
+    
+    @Override
+    protected void validateFields() {
+        this.validationSupport.registerValidator(this.name.getField(), Validator.combine(
+                BaseFormFieldsValidity.getEmptyfieldValidator(),
+                Validator.createPredicateValidator(Fields.NAME.getPredicate(), 
+                        getMaxFieldLengthMessage(Fields.NAME.getIntLength()))));
+        this.validationSupport.registerValidator(this.address.getField(), Validator.combine(
+=====================================================================
+Found a 7 line (74 tokens) duplication in the following files: 
+Starting at line 49 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java
+
+            starters.entrySet().forEach(e -> {
+                PdfPCell c1 = new PdfPCell(new Phrase(e.getKey(), cellFont));
+                c1.setFixedHeight(20);
+                c1.setVerticalAlignment(Element.ALIGN_LEFT);
+                PdfPCell c2 = new PdfPCell(new Phrase(e.getValue(), cellFont));
+                c2.setFixedHeight(20);
+                c2.setVerticalAlignment(Element.ALIGN_LEFT);
+=====================================================================
+Found a 16 line (71 tokens) duplication in the following files: 
+Starting at line 45 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 45 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 45 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        this.role.getField().setValue(entity.getAdministrationMemberRole());
+    }
+    
+    /**
+     * Get data from fields.
+     * @return data {@link Map} with label-value
+     */
+    public Map<String, String> getFieldsData() {
+        Map<String, String> data = new HashMap<>(super.getFieldsData());
+        data.put(Fields.ROLE.getClassFieldName(), this.role.getFieldValue().getRoleDescription());
+        return data;
+    }
+    
+    @Override
+    protected void updateParentView() {
+        ((AdministrationMemberPanel) this.parentView).updateView();
+=====================================================================
+Found a 12 line (71 tokens) duplication in the following files: 
+Starting at line 47 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 45 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+
+        this.address.getField().setText(entity.getAddress());
+        this.description.getField().setText(entity.getDescription());
+    }
+
+    /**
+     * Get data from fields.
+     * @return data {@link Map} with label-value
+     */
+    public Map<String, String> getFieldsData() {
+        Map<String, String> data = new HashMap<>();
+        data.put(Fields.NAME.getClassFieldName(), this.name.getFieldValue());
+        data.put(Fields.ADDRESS.getClassFieldName(), this.address.getFieldValue());
+=====================================================================
+Found a 10 line (67 tokens) duplication in the following files: 
+Starting at line 65 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 63 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+Starting at line 198 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/abstractviews/APersonFormPanel.java
+
+        ((FacilityPanel) this.parentView).updateView();
+    }
+    
+    @Override
+    protected void validateFields() {
+        this.validationSupport.registerValidator(this.name.getField(), Validator.combine(
+                BaseFormFieldsValidity.getEmptyfieldValidator(),
+                Validator.createPredicateValidator(Fields.NAME.getPredicate(), 
+                        getMaxFieldLengthMessage(Fields.NAME.getIntLength()))));
+        this.validationSupport.registerValidator(this.address.getField(), Validator.combine(
+=====================================================================
+Found a 16 line (66 tokens) duplication in the following files: 
+Starting at line 77 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 71 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+
+                        getMaxFieldLengthMessage(Fields.ADDRESS.getIntLength()))));
+        this.validationSupport.registerValidator(this.description.getField(), Validator.combine(
+                BaseFormFieldsValidity.getEmptyfieldValidator(),
+                Validator.createPredicateValidator(Fields.DESCRIPTION.getPredicate(), 
+                        getMaxFieldLengthMessage(Fields.DESCRIPTION.getIntLength()))));
+    }
+    
+    /**
+     * Enum that represent form fields, with class field name, label name to show on form view,
+     * maxLength and a Predicate for validation test.
+     * @author nbrunetti
+     *
+     */
+    public enum Fields {
+       
+        NAME("name", "Ruolo", Length.NAME, BaseFormFieldsValidity.checkFieldLength(Length.NAME.getLength())),
+=====================================================================
+Found a 10 line (60 tokens) duplication in the following files: 
+Starting at line 32 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 30 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+
+        this.address = new VerticalLabelTextFieldBox(Fields.ADDRESS.getLabel());
+        this.description = new VerticalLabelTextAreaBox(Fields.DESCRIPTION.getLabel());
+        this.setLayout();
+        this.validateFields();
+    }
+    
+    @Override
+    protected void setLayout() {
+        super.setLayout();
+        this.body.getChildren().addAll(this.name, this.address, this.description);
+=====================================================================
+Found a 4 line (53 tokens) duplication in the following files: 
+Starting at line 136 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java
+Starting at line 147 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java
+
+        this.playersRows.forEach(h -> map.put(((TextField)h.getChildren().get(0)).getText(),
+                ((TextField)h.getChildren().get(1)).getText()));
+        return map;
+    }
+=====================================================================
+Found a 15 line (52 tokens) duplication in the following files: 
+Starting at line 96 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java
+Starting at line 88 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java
+
+        result = prime * result + ((administrationMemberRole == null) ? 0 : administrationMemberRole.hashCode());
+        return result;
+    }
+
+    /* (non-Javadoc)
+     * @see java.lang.Object#equals(java.lang.Object)
+     */
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj)
+            return true;
+        if (!super.equals(obj))
+            return false;
+        if (getClass() != obj.getClass())
+            return false;
+=====================================================================
+Found a 13 line (52 tokens) duplication in the following files: 
+Starting at line 31 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 31 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 31 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        this.role = new VerticalLabelChoiceFieldBox<>(Fields.ROLE.getLabel(), Arrays.asList(AdministrationMemberRole.values()));
+        this.setLayout();
+        this.validateFields();
+    }
+
+    @Override
+    protected void setLayout() {
+        super.setLayout();
+        this.body.getChildren().addAll(this.role);
+    }
+    
+    @Override
+    public void fillFormWithData(final AdministrationMember entity) {
+=====================================================================
+Found a 24 line (51 tokens) duplication in the following files: 
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberFormPanel.java
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberFormPanel.java
+Starting at line 60 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberFormPanel.java
+
+        ((AdministrationMemberPanel) this.parentView).updateView();
+    }
+    
+    @Override
+    protected void validateFields() {
+        super.validateFields();
+        this.validationSupport.registerValidator(this.role.getField(), Validator.createEmptyValidator("Seleziona ruolo"));
+    }
+    
+    /**
+     * Enum that represent form fields, with class field name, label name to show on form view,
+     * maxLength and a Predicate for validation test.
+     * @author nbrunetti
+     *
+     */
+    public enum Fields {
+        
+        /*
+         * This is a special case: the role has predefined values chosen by a combobox.
+         * Length and predicate should not be specified because they're not essential.
+         * They are however written to maintain consistency with codes written in other classes.
+         * The validity checks for role will be performed directly by Validator class.
+         */
+        ROLE("administrationMemberRole", "Ruolo", Length.ROLE, s -> true);
+=====================================================================
+Found a 4 line (50 tokens) duplication in the following files: 
+Starting at line 55 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java
+Starting at line 53 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java
+Starting at line 174 of /home/danysk/git/oop17-brunetti-nicola-sportclubmanager/src/main/java/com/biaren/sportclubmanager/corebundle/views/abstractviews/APersonFormPanel.java
+
+    public Map<String, String> getFieldsData() {
+        Map<String, String> data = new HashMap<>();
+        data.put(Fields.NAME.getClassFieldName(), this.name.getFieldValue());
+        data.put(Fields.ADDRESS.getClassFieldName(), this.address.getFieldValue());

@@ -1,0 +1,460 @@
+src/main/java/com/biaren/App.java:11:	Parameter 'args' is not assigned and could be declared final
+src/main/java/com/biaren/App.java:16:	Parameter 'stage' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/LoginController.java:14:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/LoginController.java:16:	The field name indicates a constant but its modifiers do not
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/LoginController.java:16:	Variables should start with a lowercase character, 'SINGLETON' starts with uppercase character.
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/LoginController.java:28:	Singleton is not thread safe
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/LoginController.java:41:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/SignupController.java:13:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/SignupController.java:15:	The field name indicates a constant but its modifiers do not
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/SignupController.java:15:	Variables should start with a lowercase character, 'SINGLETON' starts with uppercase character.
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/SignupController.java:26:	Singleton is not thread safe
+src/main/java/com/biaren/sportclubmanager/adminbundle/controller/SignupController.java:50:	Parameter 'userRole' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/adminbundle/model/UserImpl.java:37:	Field userId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/adminbundle/model/UserImpl.java:39:	Field username has the same name as a method
+src/main/java/com/biaren/sportclubmanager/adminbundle/model/UserImpl.java:40:	Field password has the same name as a method
+src/main/java/com/biaren/sportclubmanager/adminbundle/model/UserImpl.java:41:	Field email has the same name as a method
+src/main/java/com/biaren/sportclubmanager/adminbundle/model/UserImpl.java:74:	Avoid instantiation through private constructors from outside of the constructors class.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java:24:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java:30:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java:31:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java:60:	Parameter 'entity' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/AdministrationMemberFormPanelController.java:99:	Consider simply returning the value vs storing it in local variable 'member'
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java:24:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java:30:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java:31:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java:60:	Parameter 'entity' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/EmployeeMemberFormPanelController.java:99:	Consider simply returning the value vs storing it in local variable 'member'
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/FacilityFormPanelController.java:21:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/FacilityFormPanelController.java:27:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/FacilityFormPanelController.java:28:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/FacilityFormPanelController.java:57:	Parameter 'entity' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/HomeControllerImpl.java:53:	Local variable 'stage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/HomeControllerImpl.java:112:	Local variable 'content' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/HomeControllerImpl.java:126:	Local variable 'content' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/LoginFormController.java:16:	Private field 'view' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/LoginFormController.java:34:	Local variable 'oldStage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/LoginFormController.java:36:	Local variable 'newStage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/MainController.java:22:	Private field 'primaryStage' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SetupController.java:16:	Private field 'view' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SetupController.java:17:	Private field 'baseModel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SignupFormController.java:23:	Private field 'view' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SignupFormController.java:55:	Local variable 'alert' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SignupFormController.java:64:	Local variable 'stage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SponsorFormPanelController.java:21:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SponsorFormPanelController.java:27:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SponsorFormPanelController.java:28:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/SponsorFormPanelController.java:86:	Consider simply returning the value vs storing it in local variable 'facility'
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java:13:	Avoid unused imports such as 'com.biaren.sportclubmanager.corebundle.views.EmployeeMemberFormPanel'
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java:26:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java:33:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java:34:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/StaffMemberFormPanelController.java:102:	Consider simply returning the value vs storing it in local variable 'member'
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/WelcomeScreenController.java:17:	Perhaps 'view' could be replaced by a local variable.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/WelcomeScreenController.java:17:	Private field 'view' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/WelcomeScreenController.java:27:	Local variable 'content' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/controller/WelcomeScreenController.java:31:	Local variable 'content' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:27:	Field administrationMemberId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:28:	Field administrationMemberRole has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:54:	Parameter 'builder' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:104:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:105:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:107:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:109:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:111:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:112:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:114:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/corebundle/model/AdministrationMember.java:114:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/BaseModelImpl.java:1:	This class has a bunch of public methods and attributes
+src/main/java/com/biaren/sportclubmanager/corebundle/model/BaseModelImpl.java:34:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/BaseModelImpl.java:36:	The field name indicates a constant but its modifiers do not
+src/main/java/com/biaren/sportclubmanager/corebundle/model/BaseModelImpl.java:36:	Variables should start with a lowercase character, 'SINGLETON' starts with uppercase character.
+src/main/java/com/biaren/sportclubmanager/corebundle/model/BaseModelImpl.java:86:	Singleton is not thread safe
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:33:	Field name has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:34:	Field surname has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:35:	Field birthDate has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:36:	Field birthPlace has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:37:	Field nationality has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:38:	Field residenceDistrict has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:39:	Field residenceAddress has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:40:	Field residenceCity has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:41:	Field residenceNation has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:42:	Field fiscalCode has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:44:	Avoid unnecessary constructors - the compiler will generate these for you
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:44:	Document empty constructor
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:103:	Parameter 'builder' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:197:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:198:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:200:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:202:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:204:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:206:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:208:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:211:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:213:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:216:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:218:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:221:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:223:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:226:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:228:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:231:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ClubMember.java:233:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ContractImpl.java:28:	Field init has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ContractImpl.java:29:	Field end has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/ContractImpl.java:30:	Field salaryForYear has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:26:	Field employeeMemberId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:28:	Field employeeMemberRole has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:54:	Parameter 'builder' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:96:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:97:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:99:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:101:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:103:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:104:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:106:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/corebundle/model/EmployeeMember.java:106:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:40:	Field facilityId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:42:	Field name has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:43:	Field address has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:44:	Field description has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:123:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:124:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:126:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:128:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:130:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:132:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:134:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:137:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:139:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:141:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:144:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/FacilityImpl.java:146:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:42:	Field sponsorId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:43:	Field name has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:44:	Field description has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:45:	Field logoPath has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:134:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:135:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:137:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:139:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:141:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:148:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:150:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:153:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:155:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:158:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:160:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:162:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SponsorImpl.java:162:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:19:	Field isIndoor has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:30:	Field totalSeats has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:31:	Field fieldLength has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:32:	Field fieldWidth has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:33:	Field isIndoor has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:117:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:118:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:120:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:122:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:124:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:125:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:127:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:129:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:131:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:133:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/corebundle/model/SportVenueImpl.java:133:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:27:	Field staffMemberId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:28:	Field staffMemberRole has the same name as a method
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:54:	Parameter 'builder' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:104:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:105:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:107:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:109:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:111:	Local variable 'other' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:112:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:114:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/sportclubmanager/corebundle/model/StaffMember.java:114:	Avoid using if statements without curly braces
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/AdministrationMemberRole.java:20:	Variables that are final and static should be all capitals, 'map' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/AdministrationMemberRole.java:23:	Local variable 'r' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/AdministrationMemberRole.java:48:	Local variable 'result' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SocietyRole.java:18:	Variables that are final and static should be all capitals, 'map' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SocietyRole.java:21:	Local variable 'r' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SocietyRole.java:47:	Local variable 'result' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyEmployee.java:18:	Variables that are final and static should be all capitals, 'map' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyEmployee.java:21:	Local variable 'r' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyEmployee.java:47:	Local variable 'result' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyStaffRole.java:23:	Variables that are final and static should be all capitals, 'map' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyStaffRole.java:26:	Local variable 'r' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/model/enums/SportSocietyStaffRole.java:52:	Local variable 'result' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/DataPersistance.java:20:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/services/DataPersistance.java:22:	Variables that are final and static should be all capitals, 'mapper' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:26:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:36:	Local variable 'document' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:41:	Local variable 'headerFont' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:42:	Local variable 'title' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:43:	Local variable 'cellFont' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:45:	Local variable 'tableStarters' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:46:	Local variable 'startersHeader' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:47:	Local variable 'tableReserves' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:48:	Local variable 'reservesHeader' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:50:	Local variable 'c1' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:53:	Local variable 'c2' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:61:	Local variable 'c1' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/services/PdfCreator.java:64:	Local variable 'c2' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseFormFooter.java:14:	Private field 'submit' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseFormFooter.java:15:	Private field 'close' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseFormFooter.java:16:	Private field 'delete' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseHeader.java:14:	Private field 'modalTitle' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseListViewHeader.java:15:	Private field 'title' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/BaseListViewHeader.java:16:	Private field 'addNewEntity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:29:	Private field 'leftContentBox' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:30:	Private field 'centerContentBox' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:31:	Private field 'rightContentBox' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:32:	Private field 'logoutButton' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:33:	Private field 'currentDateTime' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:59:	Local variable 'iv' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:74:	Local variable 'currentUserBox' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeHeaderPanel.java:75:	Local variable 'currentDateTimeBox' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/HomeMenuPanel.java:46:	Local variable 'hb' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewparts/ModalView.java:19:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/AdministrationMemberPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseForm.java:57:	Overridable method 'attachEvents' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseForm.java:88:	Local variable 'stage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseForm.java:109:	Local variable 'alert' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseForm.java:167:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseListView.java:39:	Overridable method 'attachEvents' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseListView.java:70:	Local variable 'dialogScene' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/BaseListView.java:80:	Local variable 'row' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/ContractFormPanel.java:14:	Private field 'init' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/ContractFormPanel.java:15:	Private field 'end' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/ContractFormPanel.java:16:	Private field 'salary' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberPanel.java:21:	Overridable method 'updateTable' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/EmployeeMemberPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java:34:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java:35:	Overridable method 'validateFields' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java:56:	Local variable 'data' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityFormPanel.java:153:	Avoid modifiers which are implied by the context
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityPanel.java:21:	Overridable method 'updateTable' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/FacilityPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/corebundle/views/HomePanel.java:77:	Local variable 'stage' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/LoginPanel.java:19:	Private field 'welcomeLabel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/LoginPanel.java:20:	Private field 'loginErrorLabel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/LoginPanel.java:33:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:22:	Private field 'title' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:23:	Private field 'teamName' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:24:	Private field 'businessName' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:25:	Private field 'submit' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:26:	Private field 'teamLogo' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:27:	Private field 'selectLogo' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SetupPanel.java:50:	Local variable 'f' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SignupPanel.java:19:	Private field 'signInLabel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SignupPanel.java:20:	Private field 'emailBox' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SignupPanel.java:33:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java:33:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java:34:	Overridable method 'validateFields' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java:54:	Local variable 'data' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorFormPanel.java:150:	Avoid modifiers which are implied by the context
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorPanel.java:21:	Overridable method 'updateTable' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SponsorPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SportVenueFormPanel.java:10:	Private field 'totalSeats' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SportVenueFormPanel.java:11:	Private field 'fieldLength' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SportVenueFormPanel.java:12:	Private field 'fieldWidth' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SportVenueFormPanel.java:13:	Private field 'indoor' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/SportVenueFormPanel.java:21:	Overridable method 'setAdditionalLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StaffMemberPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StatisticsPanel.java:16:	Use explicit scoping instead of the default package private level
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StatisticsPanel.java:17:	Use explicit scoping instead of the default package private level
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StatisticsPanel.java:18:	Use explicit scoping instead of the default package private level
+src/main/java/com/biaren/sportclubmanager/corebundle/views/StatisticsPanel.java:19:	Use explicit scoping instead of the default package private level
+src/main/java/com/biaren/sportclubmanager/corebundle/views/WelcomeScreenPanel.java:18:	Private field 'contentBox' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/corebundle/views/interfaces/FormView.java:32:	Avoid modifiers which are implied by the context
+src/main/java/com/biaren/sportclubmanager/corebundle/views/interfaces/FormView.java:41:	Avoid modifiers which are implied by the context
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:18:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:25:	Local variable 'administrationMemberIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:35:	Local variable 'administrationMemberNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:45:	Local variable 'administrationMemberSurnameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:55:	Local variable 'administrationMemberBirthdateCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:65:	Local variable 'administrationMemberBirthPlaceCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:75:	Local variable 'administrationMemberNationalityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:85:	Local variable 'administrationMemberResidenceDistrictCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:95:	Local variable 'administrationMemberResidenceAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:105:	Local variable 'administrationMemberResidenceCityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:115:	Local variable 'administrationMemberResidenceNationCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:125:	Local variable 'administrationMemberFiscalCodeCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:135:	Local variable 'administrationMemberRoleCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/AdministrationTableUtil.java:145:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:19:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:26:	Local variable 'employeeMemberIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:36:	Local variable 'employeeMemberNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:46:	Local variable 'employeeMemberSurnameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:56:	Local variable 'employeeMemberBirthdateCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:66:	Local variable 'employeeMemberBirthPlaceCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:76:	Local variable 'employeeMemberNationalityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:86:	Local variable 'employeeMemberResidenceDistrictCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:96:	Local variable 'employeeMemberResidenceAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:106:	Local variable 'employeeMemberResidenceCityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:116:	Local variable 'employeeMemberResidenceNationCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:126:	Local variable 'employeeMemberFiscalCodeCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:136:	Local variable 'employeeMemberRoleCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/EmployeeTableUtil.java:146:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:17:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:24:	Local variable 'facilityIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:34:	Local variable 'facilityNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:44:	Local variable 'facilityAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:54:	Local variable 'facilityDescriptionCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/FacilityTableUtil.java:64:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SponsorTableUtil.java:16:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SponsorTableUtil.java:23:	Local variable 'sponsorIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SponsorTableUtil.java:33:	Local variable 'sponsorNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SponsorTableUtil.java:44:	Local variable 'sponsorDescriptionCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SponsorTableUtil.java:54:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:12:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:15:	Local variable 'sportVenueIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:21:	Local variable 'sportVenueNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:27:	Local variable 'sportVenueAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:33:	Local variable 'sportVenueDescriptionCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:39:	Local variable 'sportVenueTotalSeatsCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:45:	Local variable 'sportVenueFieldLengthCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:51:	Local variable 'fieldWidthCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/SportVenueTableUtil.java:57:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:18:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:25:	Local variable 'staffMemberIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:35:	Local variable 'staffMemberNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:45:	Local variable 'staffMemberSurnameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:55:	Local variable 'staffMemberBirthdateCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:65:	Local variable 'staffMemberBirthPlaceCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:75:	Local variable 'staffMemberNationalityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:85:	Local variable 'staffMemberResidenceDistrictCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:95:	Local variable 'staffMemberResidenceAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:105:	Local variable 'staffMemberResidenceCityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:115:	Local variable 'staffMemberResidenceNationCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:125:	Local variable 'staffMemberFiscalCodeCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:135:	Local variable 'staffMemberRoleCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/corebundle/viewutil/StaffTableUtil.java:145:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerMatchDataFormPanelController.java:25:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerMatchDataFormPanelController.java:27:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerMatchDataFormPanelController.java:28:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerMatchDataFormPanelController.java:102:	Consider simply returning the value vs storing it in local variable 'member'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerPlayerFormPanelController.java:24:	A class which only has private constructors should be final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerPlayerFormPanelController.java:26:	Private field 'entity' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerPlayerFormPanelController.java:27:	Private field 'form' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/controller/SoccerPlayerFormPanelController.java:97:	Consider simply returning the value vs storing it in local variable 'member'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/enums/SoccerRole.java:6:	Avoid unused imports such as 'com.biaren.sportclubmanager.corebundle.model.enums.AdministrationMemberRole'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/enums/SoccerRole.java:8:	Avoid unused imports such as 'com.biaren.sportclubmanager.soccerbundle.enums.SoccerRole.SoccerRoleZone'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/enums/SoccerRole.java:37:	Variables that are final and static should be all capitals, 'map' is not all capitals.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/enums/SoccerRole.java:40:	Local variable 'r' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/enums/SoccerRole.java:77:	Local variable 'result' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:20:	Private field 'homeTeamGoal' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:21:	Private field 'awayTeamGoal' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:50:	Field date has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:51:	Field homeTeam has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:52:	Field awayTeam has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:53:	Field homeTeamGoal has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:54:	Field awayTeamGoal has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:55:	Field matchPlayersList has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:58:	Field goals has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:60:	Avoid unnecessary constructors - the compiler will generate these for you
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerMatchData.java:60:	Document empty constructor
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:9:	Avoid unused imports such as 'com.fasterxml.jackson.annotation.JsonIgnore'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:10:	Avoid unused imports such as 'com.fasterxml.jackson.annotation.JsonIgnoreProperties'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:39:	Field soccerPlayerId has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:40:	Field height has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:41:	Field weight has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:42:	Field mainRole has the same name as a method
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:169:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:177:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/soccerbundle/models/SoccerPlayer.java:177:	Parameter 'obj' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:30:	Private field 'playersRows' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:31:	Private field 'reserveRows' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:32:	Private field 'createPdf' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:104:	Local variable 'n' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:105:	Local variable 'names' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:114:	Local variable 'l' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:115:	Consider simply returning the value vs storing it in local variable 'l'
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:135:	Local variable 'map' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/MatchListPanel.java:146:	Local variable 'map' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataPanel.java:21:	Overridable method 'updateTable' called during object construction
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerMatchDataPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerPanel.java:22:	Overridable method 'setLayout' called during object construction
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerPanel.java:28:	Overriding method merely calls super
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerPanel.java:37:	Avoid catching NullPointerException; consider removing the cause of the NPE.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/views/SoccerPlayerPanel.java:37:	Avoid empty catch blocks
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:18:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:25:	Local variable 'dateCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:35:	Local variable 'homeTeamGoalCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:37:	Local variable 's' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:48:	Local variable 'awayTeamGoalCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:50:	Local variable 's' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerGameMatchTableUtil.java:61:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:18:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:25:	Local variable 'soccerPlayerIdCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:35:	Local variable 'soccerPlayerNameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:45:	Local variable 'soccerPlayerSurnameCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:55:	Local variable 'soccerPlayerBirthdateCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:65:	Local variable 'soccerPlayerBirthPlaceCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:75:	Local variable 'soccerPlayerNationalityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:85:	Local variable 'soccerPlayerResidenceDistrictCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:95:	Local variable 'soccerPlayerResidenceAddressCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:105:	Local variable 'soccerPlayerResidenceCityCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:115:	Local variable 'soccerPlayerResidenceNationCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:125:	Local variable 'soccerPlayerFiscalCodeCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:135:	Local variable 'soccerPlayerHeightCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:145:	Local variable 'soccerPlayerWeightCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:155:	Local variable 'soccerPlaterMainRoleCol' could be declared final
+src/main/java/com/biaren/sportclubmanager/soccerbundle/viewutil/SoccerPlayerTableUtil.java:165:	Local variable 'list' could be declared final
+src/main/java/com/biaren/sportclubmanager/utility/enums/MavenDirLayoutFolder.java:20:	Parameter 'name' is not assigned and could be declared final
+src/main/java/com/biaren/sportclubmanager/utility/enums/TextStrings.java:48:	Parameter 'name' is not assigned and could be declared final
+src/main/java/com/biaren/utility/BiarenFileHandler.java:33:	Local variable 'f' could be declared final
+src/main/java/com/biaren/utility/BiarenFileHandler.java:45:	Avoid modifiers which are implied by the context
+src/main/java/com/biaren/utility/BiarenFileHandler.java:81:	Local variable 'newPath' could be declared final
+src/main/java/com/biaren/utility/BiarenFileHandler.java:82:	Local variable 'original' could be declared final
+src/main/java/com/biaren/utility/BiarenFileWriter.java:18:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/utility/BiarenFileWriter.java:61:	Local variable 'p' could be declared final
+src/main/java/com/biaren/utility/BiarenPathHandler.java:229:	When doing a String.toLowerCase()/toUpperCase() call, use a Locale
+src/main/java/com/biaren/utility/BiarenReadFile.java:84:	Avoid unnecessary if..then..else statements when returning booleans
+src/main/java/com/biaren/utility/BiarenUtil.java:11:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/utility/BiarenUtil.java:22:	Local variable 'alert' could be declared final
+src/main/java/com/biaren/utility/DateUtil.java:12:	All methods are static.  Consider using a utility class instead. Alternatively, you could add a private constructor or make the class abstract to silence this warning.
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:22:	Private field 'timeLabel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:23:	Private field 'dateLabel' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:36:	Local variable 'timeline' could be declared final
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:39:	Parameter 'actionEvent' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:41:	When instantiating a SimpleDateFormat object, specify a Locale
+src/main/java/com/biaren/utility/viewparts/DateTimeBox.java:42:	When instantiating a SimpleDateFormat object, specify a Locale
+src/main/java/com/biaren/utility/viewparts/VerticalLabelCheckBoxFieldBox.java:21:	Avoid unused constructor parameters such as 'choices'.
+src/main/java/com/biaren/utility/viewparts/VerticalLabelCheckBoxFieldBox.java:21:	Consider using varargs for methods or constructors which take an array the last parameter.
+src/main/java/com/biaren/utility/viewparts/VerticalLabelChoiceFieldBox.java:20:	Private field 'choices' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalLabelChoiceFieldBox.java:27:	Parameter 'choices' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalLabelComboBox.java:20:	Private field 'choices' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalLabelDatePickerBox.java:20:	Parameter 'labelText' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalLabelDatePickerBox.java:39:	Local variable 'date' could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalLabelTextAreaBox.java:19:	Parameter 'labelText' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalLabelTextFieldBox.java:21:	Parameter 'labelText' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:25:	Private field 'box' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:26:	Private field 'toggleButtonList' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:27:	Private field 'choices' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:28:	Private field 'label' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:31:	Private field 'test' could be made final; it is only initialized in the declaration or constructor.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:38:	Overridable method 'generateButtonList' called during object construction
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:76:	Parameter 'event' is not assigned and could be declared final
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:77:	Avoid unused local variables such as 'b'.
+src/main/java/com/biaren/utility/viewparts/VerticalMultipleButtonChoiceBox.java:77:	Local variable 'b' could be declared final
+src/main/java/com/biaren/utility/viewparts/abstractviewparts/VerticalLabelFieldBox.java:29:	Overridable method 'setLayout' called during object construction
